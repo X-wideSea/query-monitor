@@ -47,7 +47,6 @@ jobs:
           - 'PHP'
         php:
           - '8.4'
-          - '7.4'
       fail-fast: false
     with:
       php: ${{ matrix.php }}
